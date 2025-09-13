@@ -1,0 +1,141 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.bg{
+    background-image: url(bg1.png);
+    width: 1700px;
+    height: 1500px;
+    background-size: cover;
+}
+.minibox{
+    width: 243px;
+    height: 50px;
+    border-radius: 10px;
+    background: #009FF5B5;
+    box-shadow: 0px 4px 4px 0px #DAD3FF;
+    text-align: center;
+    gap: 10px;
+    display: flex;
+
+}
+.minibox2{
+    width: 1440px;
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+}
+.yozuv{
+    font-family: Roboto;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+    color: white;
+    width: 151px;
+    height: 22px;
+
+
+}
+.yozuv1{
+    font-family: Roboto;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    color: #D5D5D6;
+    text-shadow: 0px 4px  0px #000000E0;
+}
+.yozuv2{
+    font-family: Roboto;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    color: #D5D5D6;
+    text-shadow: 0px 4px  0px #000000E0;
+}
+.minibox3{
+    width: 604px;
+    height: 103px;
+    border-radius: 50px;
+    border-width: 11px;
+    background: #FFC611;
+    border: 11px solid #5A5555;
+    margin: 293px 497px 442px;
+}
+.yozuv3{
+    font-family: Roboto;
+font-weight: 700;
+font-style: Bold;
+font-size: 36px;
+color: #000000;
+text-shadow: 0px 4px  0px #0047FF;
+margin: auto;
+
+}
+.minibox4{
+    display: flex;
+    width: 1440px;
+    height: 500px;
+    justify-content: space-between;
+}
+.minibox5{
+    width: 360px;
+    height: 100px;
+    opacity: 1;
+    background: #1F1F1F;
+    box-shadow: 8px 7px 20px 0px #FFFFFF;
+}
+.yozuv4{
+    font-family: Roboto;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 36px;
+color: #000000;
+text-shadow: 0px 4px  0px #FFC200;
+margin: 0px 110px;
+}
+.megabox{
+    width: 1700px;
+    height: 1300px;
+    background: #000000;
+    box-shadow: 0px 4px 18.6px 0px #000000;
+}
+.yozuv5{
+    font-family: Roboto;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 64px;
+color: #5A5555;
+text-shadow: 0px 4px 0px #FFFFFF;
+margin:0px 700px;
+}
+.yozuv6{
+    width: 663px;
+height: 140px;
+color: #FFFFFF;
+font-family: Roboto;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 27px;
+
+
+}
+.aaaa{
+    display: flex;
+    gap: 20px;
+}
+.knopka{
+    width: 278px;
+height: 61px;
+background: #535353;
+box-shadow: 0px 7px 12.8px 0px #FFFFFF;
+margin: 0px 716px;
+
+}
+.knopka1{
+    width: 278px;
+height: 61px;
+background: #FFC200;
+box-shadow: 0px 7px 12.8px 0px #FFFFFF;
+
+}
